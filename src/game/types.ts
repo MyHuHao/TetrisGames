@@ -1,0 +1,10 @@
+export type PieceType = 'I' | 'O' | 'T' | 'S' | 'Z' | 'J' | 'L'
+export type Rotation = 0 | 1 | 2 | 3
+export type Cell = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+export type Point = { x: number; y: number }
+export type Piece = { type: PieceType; rotation: Rotation; x: number; y: number }
+export type GameState = 'ready' | 'running' | 'paused' | 'over'
+export type Board = Cell[][]
+export const COLS = 10
+export const ROWS = 20
+export const TYPES: PieceType[] = ['I','O','T','S','Z','J','L']
